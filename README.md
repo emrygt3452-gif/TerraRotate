@@ -87,8 +87,8 @@ USDA datasets cover the **United States**, so field analysis works for US locati
 ## Run locally
 
 ```bash
-git clone https://github.com/muzafferpayas4/Terra_Rotate_NasaApps.git
-cd Terra_Rotate_NasaApps
+git clone https://github.com/emrygt3452-gif/TerraRotate.git
+cd TerraRotate
 pip install -r requirements.txt
 streamlit run app.py
 ```
